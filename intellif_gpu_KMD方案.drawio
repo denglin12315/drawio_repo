@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="DGv6c2LP1rq8hHfJFz-g">
-    <mxGraphModel dx="1712" dy="948" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2054" dy="1137" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -229,6 +229,36 @@
         </mxCell>
         <mxCell id="tkWrQP32MBGLiGrTavLQ-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fa6800;fontColor=#000000;strokeColor=#C73500;" value="&lt;span&gt;&lt;span style=&quot;font-size: 10px; text-align: left; white-space: nowrap;&quot;&gt;PF2VF / VF2PF — 门铃&lt;/span&gt;&lt;br style=&quot;font-size: 10px; text-align: left; white-space: nowrap;&quot;&gt;&lt;span style=&quot;font-size: 10px; text-align: left; white-space: nowrap;&quot;&gt;(doorbell)&lt;/span&gt;&lt;/span&gt;" vertex="1">
           <mxGeometry height="40" width="190" x="375" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="tkWrQP32MBGLiGrTavLQ-39" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="225" width="708" x="924" y="356" as="geometry" />
+        </mxCell>
+        <mxCell id="tkWrQP32MBGLiGrTavLQ-40" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;" value="内存/页表管理" vertex="1">
+          <mxGeometry height="60" width="120" x="984" y="394" as="geometry" />
+        </mxCell>
+        <mxCell id="tkWrQP32MBGLiGrTavLQ-41" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;" value="pcie/bar" vertex="1">
+          <mxGeometry height="60" width="120" x="1141" y="394" as="geometry" />
+        </mxCell>
+        <mxCell id="tkWrQP32MBGLiGrTavLQ-42" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;" value="初始化/contex" vertex="1">
+          <mxGeometry height="60" width="120" x="1298" y="394" as="geometry" />
+        </mxCell>
+        <mxCell id="tkWrQP32MBGLiGrTavLQ-43" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;" value="gpu info/topo" vertex="1">
+          <mxGeometry height="60" width="120" x="1455" y="394" as="geometry" />
+        </mxCell>
+        <mxCell id="tkWrQP32MBGLiGrTavLQ-44" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;" value="命令提交" vertex="1">
+          <mxGeometry height="60" width="120" x="984" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="tkWrQP32MBGLiGrTavLQ-45" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;" value="中断/hwEvent" vertex="1">
+          <mxGeometry height="60" width="120" x="1141" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="tkWrQP32MBGLiGrTavLQ-46" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;" value="同步策略" vertex="1">
+          <mxGeometry height="60" width="120" x="1298" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="tkWrQP32MBGLiGrTavLQ-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;" value="profiler/sanitizer" vertex="1">
+          <mxGeometry height="60" width="120" x="1455" y="492" as="geometry" />
+        </mxCell>
+        <mxCell id="tkWrQP32MBGLiGrTavLQ-48" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="HOST" vertex="1">
+          <mxGeometry height="68" width="708" x="928" y="242" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
