@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="DGv6c2LP1rq8hHfJFz-g">
-    <mxGraphModel dx="2054" dy="1137" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1712" dy="948" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -231,34 +231,130 @@
           <mxGeometry height="40" width="190" x="375" y="830" as="geometry" />
         </mxCell>
         <mxCell id="tkWrQP32MBGLiGrTavLQ-39" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="225" width="708" x="924" y="356" as="geometry" />
+          <mxGeometry height="225" width="708" x="1047" y="443" as="geometry" />
         </mxCell>
         <mxCell id="tkWrQP32MBGLiGrTavLQ-40" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;" value="内存/页表管理" vertex="1">
-          <mxGeometry height="60" width="120" x="984" y="394" as="geometry" />
+          <mxGeometry height="60" width="120" x="1107" y="481" as="geometry" />
         </mxCell>
         <mxCell id="tkWrQP32MBGLiGrTavLQ-41" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;" value="pcie/bar" vertex="1">
-          <mxGeometry height="60" width="120" x="1141" y="394" as="geometry" />
+          <mxGeometry height="60" width="120" x="1264" y="481" as="geometry" />
         </mxCell>
         <mxCell id="tkWrQP32MBGLiGrTavLQ-42" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;" value="初始化/contex" vertex="1">
-          <mxGeometry height="60" width="120" x="1298" y="394" as="geometry" />
+          <mxGeometry height="60" width="120" x="1421" y="481" as="geometry" />
         </mxCell>
         <mxCell id="tkWrQP32MBGLiGrTavLQ-43" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;" value="gpu info/topo" vertex="1">
-          <mxGeometry height="60" width="120" x="1455" y="394" as="geometry" />
+          <mxGeometry height="60" width="120" x="1578" y="481" as="geometry" />
         </mxCell>
         <mxCell id="tkWrQP32MBGLiGrTavLQ-44" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;" value="命令提交" vertex="1">
-          <mxGeometry height="60" width="120" x="984" y="490" as="geometry" />
+          <mxGeometry height="60" width="120" x="1107" y="577" as="geometry" />
         </mxCell>
         <mxCell id="tkWrQP32MBGLiGrTavLQ-45" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;" value="中断/hwEvent" vertex="1">
-          <mxGeometry height="60" width="120" x="1141" y="490" as="geometry" />
+          <mxGeometry height="60" width="120" x="1264" y="577" as="geometry" />
         </mxCell>
         <mxCell id="tkWrQP32MBGLiGrTavLQ-46" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;" value="同步策略" vertex="1">
-          <mxGeometry height="60" width="120" x="1298" y="490" as="geometry" />
+          <mxGeometry height="60" width="120" x="1421" y="577" as="geometry" />
         </mxCell>
         <mxCell id="tkWrQP32MBGLiGrTavLQ-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;" value="profiler/sanitizer" vertex="1">
-          <mxGeometry height="60" width="120" x="1455" y="492" as="geometry" />
+          <mxGeometry height="60" width="120" x="1578" y="579" as="geometry" />
         </mxCell>
-        <mxCell id="tkWrQP32MBGLiGrTavLQ-48" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="HOST" vertex="1">
-          <mxGeometry height="68" width="708" x="928" y="242" as="geometry" />
+        <mxCell id="tkWrQP32MBGLiGrTavLQ-48" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="UMD" vertex="1">
+          <mxGeometry height="68" width="708" x="1047" y="309" as="geometry" />
+        </mxCell>
+        <mxCell id="tkWrQP32MBGLiGrTavLQ-49" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Application" vertex="1">
+          <mxGeometry height="68" width="708" x="1047" y="194" as="geometry" />
+        </mxCell>
+        <mxCell id="tkWrQP32MBGLiGrTavLQ-50" edge="1" parent="1" source="tkWrQP32MBGLiGrTavLQ-48" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="tkWrQP32MBGLiGrTavLQ-49" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="936" y="643" as="sourcePoint" />
+            <mxPoint x="1401" y="279" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tkWrQP32MBGLiGrTavLQ-51" edge="1" parent="1" source="tkWrQP32MBGLiGrTavLQ-39" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="tkWrQP32MBGLiGrTavLQ-48" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1337" y="425" as="sourcePoint" />
+            <mxPoint x="1387" y="375" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tkWrQP32MBGLiGrTavLQ-52" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="902.11" y="409" as="sourcePoint" />
+            <mxPoint x="1945" y="409" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tkWrQP32MBGLiGrTavLQ-54" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="User space" vertex="1">
+          <mxGeometry height="30" width="107" x="913" y="372" as="geometry" />
+        </mxCell>
+        <mxCell id="tkWrQP32MBGLiGrTavLQ-55" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Kernel space" vertex="1">
+          <mxGeometry height="30" width="107" x="916" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="tkWrQP32MBGLiGrTavLQ-56" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="DRM" vertex="1">
+          <mxGeometry height="60" width="120" x="1821" y="446" as="geometry" />
+        </mxCell>
+        <mxCell id="tkWrQP32MBGLiGrTavLQ-57" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="TTM" vertex="1">
+          <mxGeometry height="60" width="120" x="1821" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="tkWrQP32MBGLiGrTavLQ-58" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="PCie Subsys" vertex="1">
+          <mxGeometry height="60" width="120" x="1821" y="594" as="geometry" />
+        </mxCell>
+        <mxCell id="tkWrQP32MBGLiGrTavLQ-60" edge="1" parent="1" source="tkWrQP32MBGLiGrTavLQ-39" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.151;exitDx=0;exitDy=0;exitPerimeter=0;" target="tkWrQP32MBGLiGrTavLQ-56" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1760" y="529" as="sourcePoint" />
+            <mxPoint x="1810" y="479" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tkWrQP32MBGLiGrTavLQ-61" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.151;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1755" y="550" as="sourcePoint" />
+            <mxPoint x="1821" y="549" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tkWrQP32MBGLiGrTavLQ-62" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.151;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1755" y="624.5" as="sourcePoint" />
+            <mxPoint x="1821" y="623.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tkWrQP32MBGLiGrTavLQ-64" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="225" width="708" x="1047" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="tkWrQP32MBGLiGrTavLQ-65" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;" value="PCIe" vertex="1">
+          <mxGeometry height="60" width="120" x="1107" y="788" as="geometry" />
+        </mxCell>
+        <mxCell id="tkWrQP32MBGLiGrTavLQ-66" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;" value="HI" vertex="1">
+          <mxGeometry height="60" width="120" x="1264" y="788" as="geometry" />
+        </mxCell>
+        <mxCell id="tkWrQP32MBGLiGrTavLQ-67" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;" value="CE" vertex="1">
+          <mxGeometry height="60" width="120" x="1421" y="788" as="geometry" />
+        </mxCell>
+        <mxCell id="tkWrQP32MBGLiGrTavLQ-68" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;" value="GMMU" vertex="1">
+          <mxGeometry height="60" width="120" x="1578" y="788" as="geometry" />
+        </mxCell>
+        <mxCell id="tkWrQP32MBGLiGrTavLQ-69" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;" value="MC" vertex="1">
+          <mxGeometry height="60" width="120" x="1107" y="884" as="geometry" />
+        </mxCell>
+        <mxCell id="tkWrQP32MBGLiGrTavLQ-70" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;" value="Cluster" vertex="1">
+          <mxGeometry height="60" width="120" x="1264" y="884" as="geometry" />
+        </mxCell>
+        <mxCell id="tkWrQP32MBGLiGrTavLQ-71" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;" value="C2C" vertex="1">
+          <mxGeometry height="60" width="120" x="1421" y="884" as="geometry" />
+        </mxCell>
+        <mxCell id="tkWrQP32MBGLiGrTavLQ-72" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;" value="CMMU" vertex="1">
+          <mxGeometry height="60" width="120" x="1578" y="886" as="geometry" />
+        </mxCell>
+        <mxCell id="tkWrQP32MBGLiGrTavLQ-73" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="894" y="708" as="sourcePoint" />
+            <mxPoint x="1794.88" y="707.11" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tkWrQP32MBGLiGrTavLQ-74" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Hardware" vertex="1">
+          <mxGeometry height="30" width="107" x="914" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="tkWrQP32MBGLiGrTavLQ-75" edge="1" parent="1" source="tkWrQP32MBGLiGrTavLQ-64" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="tkWrQP32MBGLiGrTavLQ-39" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1361" y="780" as="sourcePoint" />
+            <mxPoint x="1411" y="730" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
