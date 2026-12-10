@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="DGv6c2LP1rq8hHfJFz-g">
-    <mxGraphModel dx="1187" dy="657" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="4279" dy="2369" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -694,28 +694,28 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="zLpVEdKdoNEhilpUSt8n-67" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="printk/pr_xx" vertex="1">
-          <mxGeometry height="60" width="657" x="1774" y="2778" as="geometry" />
+          <mxGeometry height="60" width="657" x="1578" y="2280" as="geometry" />
         </mxCell>
         <mxCell id="zLpVEdKdoNEhilpUSt8n-71" edge="1" parent="1" source="zLpVEdKdoNEhilpUSt8n-68" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zLpVEdKdoNEhilpUSt8n-67">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="zLpVEdKdoNEhilpUSt8n-68" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="log subsys支持log level DEBUG/INFO/WARN/ERR ......" vertex="1">
-          <mxGeometry height="60" width="657" x="1774" y="2680" as="geometry" />
+          <mxGeometry height="60" width="657" x="1578" y="2182" as="geometry" />
         </mxCell>
         <mxCell id="zLpVEdKdoNEhilpUSt8n-70" edge="1" parent="1" source="zLpVEdKdoNEhilpUSt8n-69" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zLpVEdKdoNEhilpUSt8n-68">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="zLpVEdKdoNEhilpUSt8n-69" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="if_log_modulename(loglvl, gdev, &quot;xxxxxxxxx&quot;)" vertex="1">
-          <mxGeometry height="60" width="657" x="1774" y="2574" as="geometry" />
+          <mxGeometry height="60" width="657" x="1578" y="2076" as="geometry" />
         </mxCell>
         <mxCell id="zLpVEdKdoNEhilpUSt8n-72" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="API" vertex="1">
-          <mxGeometry height="30" width="60" x="1714" y="2587" as="geometry" />
+          <mxGeometry height="30" width="60" x="1518" y="2089" as="geometry" />
         </mxCell>
         <mxCell id="zLpVEdKdoNEhilpUSt8n-73" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="打印subsys实现" vertex="1">
-          <mxGeometry height="30" width="84" x="1690" y="2695" as="geometry" />
+          <mxGeometry height="30" width="84" x="1494" y="2197" as="geometry" />
         </mxCell>
         <mxCell id="zLpVEdKdoNEhilpUSt8n-74" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="内核API" vertex="1">
-          <mxGeometry height="30" width="84" x="1690" y="2793" as="geometry" />
+          <mxGeometry height="30" width="84" x="1494" y="2295" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
