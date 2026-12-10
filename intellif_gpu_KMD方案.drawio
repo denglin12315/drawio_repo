@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="DGv6c2LP1rq8hHfJFz-g">
-    <mxGraphModel dx="988" dy="547" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1187" dy="657" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -504,7 +504,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="zLpVEdKdoNEhilpUSt8n-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;" value="DDR" vertex="1">
-          <mxGeometry height="92" width="233" x="1553" y="1617" as="geometry" />
+          <mxGeometry height="92" width="206" x="1566" y="1617" as="geometry" />
         </mxCell>
         <mxCell id="zLpVEdKdoNEhilpUSt8n-21" edge="1" parent="1" source="zLpVEdKdoNEhilpUSt8n-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="zLpVEdKdoNEhilpUSt8n-19">
           <mxGeometry relative="1" x="-0.0392" as="geometry">
@@ -515,10 +515,10 @@
           <mxGeometry height="40" width="94" x="1622" y="1651" as="geometry" />
         </mxCell>
         <mxCell id="zLpVEdKdoNEhilpUSt8n-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;" value="L3" vertex="1">
-          <mxGeometry height="92" width="233" x="1552.5" y="1483" as="geometry" />
+          <mxGeometry height="92" width="199.5" x="1568.75" y="1480" as="geometry" />
         </mxCell>
-        <mxCell id="zLpVEdKdoNEhilpUSt8n-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ECC err" vertex="1">
-          <mxGeometry height="40" width="94" x="1622" y="1509" as="geometry" />
+        <mxCell id="zLpVEdKdoNEhilpUSt8n-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="ECC err&lt;div&gt;（触发odecc_uncorr_err_intr）&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="160" x="1588" y="1509" as="geometry" />
         </mxCell>
         <mxCell id="zLpVEdKdoNEhilpUSt8n-6" edge="1" parent="1" source="zLpVEdKdoNEhilpUSt8n-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zLpVEdKdoNEhilpUSt8n-5">
           <mxGeometry relative="1" as="geometry" />
@@ -529,7 +529,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="zLpVEdKdoNEhilpUSt8n-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;" value="HI" vertex="1">
-          <mxGeometry height="92" width="233" x="1552" y="1335" as="geometry" />
+          <mxGeometry height="92" width="202.25" x="1566" y="1334" as="geometry" />
         </mxCell>
         <mxCell id="zLpVEdKdoNEhilpUSt8n-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="AXI bus error" vertex="1">
           <mxGeometry height="40" width="94" x="1621.5" y="1364" as="geometry" />
@@ -537,13 +537,13 @@
         <mxCell id="zLpVEdKdoNEhilpUSt8n-11" edge="1" parent="1" source="zLpVEdKdoNEhilpUSt8n-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zLpVEdKdoNEhilpUSt8n-10">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="zLpVEdKdoNEhilpUSt8n-12" connectable="0" parent="zLpVEdKdoNEhilpUSt8n-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#E51400,#FF0000);" value="如果RRESP_UE_EN开启，坏&lt;div&gt;页读变成AXI bus error int&lt;/div&gt;" vertex="1">
+        <mxCell id="zLpVEdKdoNEhilpUSt8n-12" connectable="0" parent="zLpVEdKdoNEhilpUSt8n-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#E51400,#FF0000);" value="如果RRESP_UE_EN开启，坏&lt;div&gt;页读以AXI bus error int上报&lt;/div&gt;" vertex="1">
           <mxGeometry relative="1" x="0.1531" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="zLpVEdKdoNEhilpUSt8n-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;" value="KMD" vertex="1">
-          <mxGeometry height="85" width="438" x="1553" y="1212" as="geometry" />
+          <mxGeometry height="85" width="414" x="1566" y="1212" as="geometry" />
         </mxCell>
         <mxCell id="zLpVEdKdoNEhilpUSt8n-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="异常中断处理" vertex="1">
           <mxGeometry height="60" width="120" x="1608.5" y="1224.5" as="geometry" />
@@ -554,8 +554,8 @@
         <mxCell id="zLpVEdKdoNEhilpUSt8n-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="bad page处理后台demon(kthread)" vertex="1">
           <mxGeometry height="60" width="120" x="1840" y="1224" as="geometry" />
         </mxCell>
-        <mxCell id="zLpVEdKdoNEhilpUSt8n-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=9;" value="1.检测坏页(ECCSTAT/ECCERRCNT)&lt;div&gt;2.查询坏页地址(ECCUADDR0/1)&lt;/div&gt;&lt;div&gt;3.写ECCPOISONADDR（退役）&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: light-dark(rgb(229, 20, 0), rgb(255, 0, 0));&quot;&gt;4.存入EEPROM/板载Flash，将VRAM物理地址标记为占用（防止再分配）&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: light-dark(rgb(229, 20, 0), rgb(255, 0, 0));&quot;&gt;5.结束当前进程&lt;/span&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="92" width="160" x="1820" y="1483" as="geometry" />
+        <mxCell id="zLpVEdKdoNEhilpUSt8n-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=9;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;1.检测坏页(ECCSTAT/ECCERRCNT)&lt;/span&gt;&lt;/div&gt;&lt;div&gt;2.查询坏页地址(ECCUADDR0/1)&lt;/div&gt;&lt;div&gt;3.写ECCPOISONADDR（退役）&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: light-dark(rgb(229, 20, 0), rgb(255, 0, 0));&quot;&gt;4.存入EEPROM/板载Flash，将VRAM物理地址标记为占用（防止再分配）&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: light-dark(rgb(229, 20, 0), rgb(255, 0, 0));&quot;&gt;5.结束当前进程&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="160" x="1820" y="1483" as="geometry" />
         </mxCell>
         <mxCell id="zLpVEdKdoNEhilpUSt8n-20" edge="1" parent="1" source="zLpVEdKdoNEhilpUSt8n-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zLpVEdKdoNEhilpUSt8n-16">
           <mxGeometry relative="1" as="geometry" />
