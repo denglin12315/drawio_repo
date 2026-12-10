@@ -693,6 +693,30 @@
         <mxCell id="zLpVEdKdoNEhilpUSt8n-65" edge="1" parent="1" source="zLpVEdKdoNEhilpUSt8n-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endSize=7;endFill=1;strokeColor=#C73500;strokeWidth=1.2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.7864;entryY=0;entryDx=0;entryDy=0;fillColor=#fa6800;" target="zLpVEdKdoNEhilpUSt8n-50" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="zLpVEdKdoNEhilpUSt8n-67" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="printk/pr_xx" vertex="1">
+          <mxGeometry height="60" width="657" x="1774" y="2778" as="geometry" />
+        </mxCell>
+        <mxCell id="zLpVEdKdoNEhilpUSt8n-71" edge="1" parent="1" source="zLpVEdKdoNEhilpUSt8n-68" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zLpVEdKdoNEhilpUSt8n-67">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zLpVEdKdoNEhilpUSt8n-68" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="log subsys支持log level DEBUG/INFO/WARN/ERR ......" vertex="1">
+          <mxGeometry height="60" width="657" x="1774" y="2680" as="geometry" />
+        </mxCell>
+        <mxCell id="zLpVEdKdoNEhilpUSt8n-70" edge="1" parent="1" source="zLpVEdKdoNEhilpUSt8n-69" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zLpVEdKdoNEhilpUSt8n-68">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zLpVEdKdoNEhilpUSt8n-69" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="if_log_modulename(loglel, gdev, &quot;xxxxxxxxx&quot;)" vertex="1">
+          <mxGeometry height="60" width="657" x="1774" y="2574" as="geometry" />
+        </mxCell>
+        <mxCell id="zLpVEdKdoNEhilpUSt8n-72" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="API" vertex="1">
+          <mxGeometry height="30" width="60" x="1714" y="2587" as="geometry" />
+        </mxCell>
+        <mxCell id="zLpVEdKdoNEhilpUSt8n-73" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="打印subsys实现" vertex="1">
+          <mxGeometry height="30" width="84" x="1690" y="2695" as="geometry" />
+        </mxCell>
+        <mxCell id="zLpVEdKdoNEhilpUSt8n-74" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="内核API" vertex="1">
+          <mxGeometry height="30" width="84" x="1690" y="2793" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
