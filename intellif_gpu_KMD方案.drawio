@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="DGv6c2LP1rq8hHfJFz-g">
-    <mxGraphModel dx="3541" dy="1960" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1187" dy="657" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -705,7 +705,7 @@
         <mxCell id="zLpVEdKdoNEhilpUSt8n-70" edge="1" parent="1" source="zLpVEdKdoNEhilpUSt8n-69" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zLpVEdKdoNEhilpUSt8n-68">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="zLpVEdKdoNEhilpUSt8n-69" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="if_log_modulename(loglel, gdev, &quot;xxxxxxxxx&quot;)" vertex="1">
+        <mxCell id="zLpVEdKdoNEhilpUSt8n-69" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="if_log_modulename(loglvl, gdev, &quot;xxxxxxxxx&quot;)" vertex="1">
           <mxGeometry height="60" width="657" x="1774" y="2574" as="geometry" />
         </mxCell>
         <mxCell id="zLpVEdKdoNEhilpUSt8n-72" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="API" vertex="1">
