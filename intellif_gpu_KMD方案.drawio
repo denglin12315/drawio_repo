@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="DGv6c2LP1rq8hHfJFz-g">
-    <mxGraphModel dx="2054" dy="1137" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1712" dy="948" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -717,14 +717,72 @@
         <mxCell id="zLpVEdKdoNEhilpUSt8n-74" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="内核API" vertex="1">
           <mxGeometry height="30" width="84" x="1494" y="2295" as="geometry" />
         </mxCell>
-        <mxCell id="Y4lrfzk9LBLuZqzkzP4k-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=16;" value="CPU" vertex="1">
-          <mxGeometry height="156" width="374" x="1713" y="2397" as="geometry" />
-        </mxCell>
-        <mxCell id="Y4lrfzk9LBLuZqzkzP4k-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;" value="地址范围匹配+路由分发" vertex="1">
-          <mxGeometry height="76" width="189" x="1802" y="2450" as="geometry" />
+        <mxCell id="Y4lrfzk9LBLuZqzkzP4k-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=16;" value="CPU single core" vertex="1">
+          <mxGeometry height="557" width="593" x="1572" y="2449" as="geometry" />
         </mxCell>
         <mxCell id="Y4lrfzk9LBLuZqzkzP4k-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;" value="片内互联&lt;div&gt;三种形式ring/mesh/crossbar&lt;/div&gt;" vertex="1">
-          <mxGeometry height="169" width="374" x="1713" y="2609" as="geometry" />
+          <mxGeometry height="341" width="579.5" x="1578.5" y="2658" as="geometry" />
+        </mxCell>
+        <mxCell id="Y4lrfzk9LBLuZqzkzP4k-5" edge="1" parent="1" source="Y4lrfzk9LBLuZqzkzP4k-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Y4lrfzk9LBLuZqzkzP4k-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Y4lrfzk9LBLuZqzkzP4k-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="PA" vertex="1">
+          <mxGeometry height="100" width="127" x="1976.5" y="2496" as="geometry" />
+        </mxCell>
+        <mxCell id="Y4lrfzk9LBLuZqzkzP4k-11" edge="1" parent="1" source="Y4lrfzk9LBLuZqzkzP4k-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Y4lrfzk9LBLuZqzkzP4k-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Y4lrfzk9LBLuZqzkzP4k-12" edge="1" parent="1" source="Y4lrfzk9LBLuZqzkzP4k-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Y4lrfzk9LBLuZqzkzP4k-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Y4lrfzk9LBLuZqzkzP4k-13" edge="1" parent="1" source="Y4lrfzk9LBLuZqzkzP4k-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Y4lrfzk9LBLuZqzkzP4k-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Y4lrfzk9LBLuZqzkzP4k-14" edge="1" parent="1" source="Y4lrfzk9LBLuZqzkzP4k-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Y4lrfzk9LBLuZqzkzP4k-9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1867" y="2777.7" />
+              <mxPoint x="1780" y="2777.7" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Y4lrfzk9LBLuZqzkzP4k-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;" value="&lt;div&gt;地址译码器&lt;/div&gt;（地址范围匹配+路由分发）" vertex="1">
+          <mxGeometry height="76" width="189" x="1772.5" y="2681" as="geometry" />
+        </mxCell>
+        <mxCell id="Y4lrfzk9LBLuZqzkzP4k-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="DDR&lt;div&gt;[起始PA,结束PA]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1630.5" y="2798" as="geometry" />
+        </mxCell>
+        <mxCell id="Y4lrfzk9LBLuZqzkzP4k-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="CXL&lt;div&gt;[起始PA,结束PA]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1807" y="2799" as="geometry" />
+        </mxCell>
+        <mxCell id="Y4lrfzk9LBLuZqzkzP4k-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="PCIE RC&lt;div&gt;[起始PA,结束PA]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1983.5" y="2799" as="geometry" />
+        </mxCell>
+        <mxCell id="Y4lrfzk9LBLuZqzkzP4k-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="MMIO&lt;div&gt;[起始PA, 结束PA]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1720" y="2910" as="geometry" />
+        </mxCell>
+        <mxCell id="Y4lrfzk9LBLuZqzkzP4k-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="APIC(中断控制器)&lt;div&gt;[起始PA,结束PA]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1899" y="2910" as="geometry" />
+        </mxCell>
+        <mxCell id="Y4lrfzk9LBLuZqzkzP4k-15" edge="1" parent="1" source="Y4lrfzk9LBLuZqzkzP4k-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.528;entryY=0.023;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Y4lrfzk9LBLuZqzkzP4k-10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1867" y="2777.8" />
+              <mxPoint x="1962.4" y="2777.8" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Y4lrfzk9LBLuZqzkzP4k-19" edge="1" parent="1" source="Y4lrfzk9LBLuZqzkzP4k-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Y4lrfzk9LBLuZqzkzP4k-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Y4lrfzk9LBLuZqzkzP4k-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="MMU" vertex="1">
+          <mxGeometry height="100" width="127" x="1800" y="2496" as="geometry" />
+        </mxCell>
+        <mxCell id="Y4lrfzk9LBLuZqzkzP4k-18" edge="1" parent="1" source="Y4lrfzk9LBLuZqzkzP4k-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Y4lrfzk9LBLuZqzkzP4k-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Y4lrfzk9LBLuZqzkzP4k-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="VA" vertex="1">
+          <mxGeometry height="100" width="127" x="1623.5" y="2496" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
