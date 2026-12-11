@@ -879,7 +879,7 @@
         <mxCell id="Y4lrfzk9LBLuZqzkzP4k-45" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="cl1" vertex="1">
           <mxGeometry height="180" width="27" x="512" y="3184" as="geometry" />
         </mxCell>
-        <mxCell id="Y4lrfzk9LBLuZqzkzP4k-52" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;" value="STM" vertex="1">
+        <mxCell id="Y4lrfzk9LBLuZqzkzP4k-52" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;" value="STM(stream状态机)" vertex="1">
           <mxGeometry height="329" width="131" x="556" y="3169" as="geometry" />
         </mxCell>
         <mxCell id="Y4lrfzk9LBLuZqzkzP4k-59" edge="1" parent="1" source="Y4lrfzk9LBLuZqzkzP4k-53" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Y4lrfzk9LBLuZqzkzP4k-54">
