@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="DGv6c2LP1rq8hHfJFz-g">
-    <mxGraphModel dx="4279" dy="2369" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2054" dy="1137" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -716,6 +716,15 @@
         </mxCell>
         <mxCell id="zLpVEdKdoNEhilpUSt8n-74" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="内核API" vertex="1">
           <mxGeometry height="30" width="84" x="1494" y="2295" as="geometry" />
+        </mxCell>
+        <mxCell id="Y4lrfzk9LBLuZqzkzP4k-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=16;" value="CPU" vertex="1">
+          <mxGeometry height="156" width="374" x="1713" y="2397" as="geometry" />
+        </mxCell>
+        <mxCell id="Y4lrfzk9LBLuZqzkzP4k-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;" value="地址范围匹配+路由分发" vertex="1">
+          <mxGeometry height="76" width="189" x="1802" y="2450" as="geometry" />
+        </mxCell>
+        <mxCell id="Y4lrfzk9LBLuZqzkzP4k-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;" value="片内互联&lt;div&gt;三种形式ring/mesh/crossbar&lt;/div&gt;" vertex="1">
+          <mxGeometry height="169" width="374" x="1713" y="2609" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
