@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="7T4_WUchwiS3GVI5nJVW">
-    <mxGraphModel dx="1672" dy="455" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2562" dy="948" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -431,10 +431,10 @@
         <mxCell id="ElHEa1uo2FIr3j50TdwK-152" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="PCIe config space PM/PME" vertex="1">
           <mxGeometry height="75" width="142" x="-363.5" y="1977" as="geometry" />
         </mxCell>
-        <mxCell id="ElHEa1uo2FIr3j50TdwK-153" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="SMU" vertex="1">
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-153" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="SMU&lt;div&gt;（功耗/温度/DPM）&lt;/div&gt;" vertex="1">
           <mxGeometry height="75" width="142" x="-169.5" y="1977" as="geometry" />
         </mxCell>
-        <mxCell id="ElHEa1uo2FIr3j50TdwK-154" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="PMU" vertex="1">
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-154" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="PMU&lt;div&gt;(Performance Counter)&lt;/div&gt;" vertex="1">
           <mxGeometry height="75" width="142" x="24.5" y="1977" as="geometry" />
         </mxCell>
         <mxCell id="ElHEa1uo2FIr3j50TdwK-157" edge="1" parent="1" source="ElHEa1uo2FIr3j50TdwK-145" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;endWidth=17;endSize=4;" target="ElHEa1uo2FIr3j50TdwK-146" value="">
@@ -448,6 +448,9 @@
             <mxPoint x="-178" y="1868" as="sourcePoint" />
             <mxPoint x="-128" y="1818" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-159" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;" value="AMDGPU RAS" vertex="1">
+          <mxGeometry height="593" width="927" x="-821" y="818.5" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
