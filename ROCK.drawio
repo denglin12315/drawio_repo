@@ -1,9 +1,12 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="7T4_WUchwiS3GVI5nJVW">
-    <mxGraphModel dx="1712" dy="948" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1672" dy="455" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-145" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;fontSize=17;" value="AMDGPU" vertex="1">
+          <mxGeometry height="174" width="602" x="-398" y="1587" as="geometry" />
+        </mxCell>
         <mxCell id="ElHEa1uo2FIr3j50TdwK-140" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=17;" value="KMD driver &amp;amp; 固件" vertex="1">
           <mxGeometry height="125" width="952" x="366" y="1616" as="geometry" />
         </mxCell>
@@ -400,6 +403,51 @@
         </mxCell>
         <mxCell id="ElHEa1uo2FIr3j50TdwK-141" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="user KFD" vertex="1">
           <mxGeometry height="98" width="237" x="1064" y="1469" as="geometry" />
+        </mxCell>
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-143" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Linux PM core" vertex="1">
+          <mxGeometry height="84" width="190.5" x="-363.5" y="1638" as="geometry" />
+        </mxCell>
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-144" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ASPM core" vertex="1">
+          <mxGeometry height="84" width="190.5" x="-42.5" y="1638" as="geometry" />
+        </mxCell>
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-146" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;fontSize=17;" value="PM" vertex="1">
+          <mxGeometry height="125" width="602" x="-398" y="1786" as="geometry" />
+        </mxCell>
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-147" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="性能与功耗控制&lt;div&gt;(DPM)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="123" x="-382" y="1824" as="geometry" />
+        </mxCell>
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-148" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="热管理" vertex="1">
+          <mxGeometry height="60" width="123" x="-233" y="1824" as="geometry" />
+        </mxCell>
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-149" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="IP电源/时钟门控" vertex="1">
+          <mxGeometry height="60" width="123" x="-84" y="1824" as="geometry" />
+        </mxCell>
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-150" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="用户态接口&lt;div&gt;(sysfs)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="123" x="65" y="1824" as="geometry" />
+        </mxCell>
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-151" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=19;" value="HW" vertex="1">
+          <mxGeometry height="134" width="602" x="-398" y="1938" as="geometry" />
+        </mxCell>
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-152" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="PCIe config space PM/PME" vertex="1">
+          <mxGeometry height="75" width="142" x="-363.5" y="1977" as="geometry" />
+        </mxCell>
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-153" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="SMU" vertex="1">
+          <mxGeometry height="75" width="142" x="-169.5" y="1977" as="geometry" />
+        </mxCell>
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-154" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="PMU" vertex="1">
+          <mxGeometry height="75" width="142" x="24.5" y="1977" as="geometry" />
+        </mxCell>
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-157" edge="1" parent="1" source="ElHEa1uo2FIr3j50TdwK-145" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;endWidth=17;endSize=4;" target="ElHEa1uo2FIr3j50TdwK-146" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-178" y="1868" as="sourcePoint" />
+            <mxPoint x="-128" y="1818" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-158" edge="1" parent="1" source="ElHEa1uo2FIr3j50TdwK-146" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endWidth=14;endSize=4;" target="ElHEa1uo2FIr3j50TdwK-151" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-178" y="1868" as="sourcePoint" />
+            <mxPoint x="-128" y="1818" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
