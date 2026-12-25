@@ -4,9 +4,6 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="ElHEa1uo2FIr3j50TdwK-50" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;" value="HW" vertex="1">
-          <mxGeometry height="203" width="553" x="190" y="1169" as="geometry" />
-        </mxCell>
         <mxCell id="kWv6ORZ2g4eyEDmvH_Sc-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;" value="AMDGPU" vertex="1">
           <mxGeometry height="230" width="500" x="190" y="220" as="geometry" />
         </mxCell>
@@ -72,6 +69,9 @@
         </mxCell>
         <mxCell id="ElHEa1uo2FIr3j50TdwK-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="AMDGPU HW" vertex="1">
           <mxGeometry height="40" width="406" x="190" y="728" as="geometry" />
+        </mxCell>
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-50" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;" value="HW" vertex="1">
+          <mxGeometry height="203" width="553" x="190" y="1169" as="geometry" />
         </mxCell>
         <mxCell id="ElHEa1uo2FIr3j50TdwK-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Thunk Layer(libhsakmt): ROCt" vertex="1">
           <mxGeometry height="40" width="406" x="190" y="648" as="geometry" />
