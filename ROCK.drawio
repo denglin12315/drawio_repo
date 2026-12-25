@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="7T4_WUchwiS3GVI5nJVW">
-    <mxGraphModel dx="2562" dy="948" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2904" dy="1137" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -449,8 +449,41 @@
             <mxPoint x="-128" y="1818" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="ElHEa1uo2FIr3j50TdwK-159" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;" value="AMDGPU RAS" vertex="1">
-          <mxGeometry height="593" width="927" x="-821" y="818.5" as="geometry" />
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-159" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;" value="User Space" vertex="1">
+          <mxGeometry height="140.5" width="903" x="-833" y="662.25" as="geometry" />
+        </mxCell>
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-161" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;" value="RAS_MGR" vertex="1">
+          <mxGeometry height="140.5" width="903" x="-833" y="1034.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-162" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;" value="RAS_CORE" vertex="1">
+          <mxGeometry height="140.5" width="903" x="-833" y="1222" as="geometry" />
+        </mxCell>
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-163" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;" value="HW" vertex="1">
+          <mxGeometry height="140.5" width="903" x="-833" y="1410" as="geometry" />
+        </mxCell>
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-164" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="sysfs&lt;div&gt;（CE/UE/POSION/badpage）&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="181" x="-757" y="708.75" as="geometry" />
+        </mxCell>
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-165" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="debugfs&lt;div&gt;（错误注入）&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="181" x="-496" y="708.75" as="geometry" />
+        </mxCell>
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-168" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="监控与警告&lt;div&gt;（趋势预警（CE 飙升）、故障定界（UE/Poison）、联动 draining、告警与 GPU reset 策略）&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="228.5" x="-235.5" y="708.75" as="geometry" />
+        </mxCell>
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-169" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;" value="AMDGPU RAS&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140.5" width="903" x="-833" y="847.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-170" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ras ip和初始化" vertex="1">
+          <mxGeometry height="60" width="181" x="-787" y="896" as="geometry" />
+        </mxCell>
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-171" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="sysfs/debug节点实现" vertex="1">
+          <mxGeometry height="60" width="181" x="-570" y="896" as="geometry" />
+        </mxCell>
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-172" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="badpage sync" vertex="1">
+          <mxGeometry height="60" width="181" x="-142" y="896" as="geometry" />
+        </mxCell>
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-173" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ras int处理" vertex="1">
+          <mxGeometry height="60" width="181" x="-354" y="896" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
