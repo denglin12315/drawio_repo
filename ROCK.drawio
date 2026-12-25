@@ -4,7 +4,7 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="ElHEa1uo2FIr3j50TdwK-140" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=17;" value="KMD dirver &amp;amp; 固件" vertex="1">
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-140" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=17;" value="KMD driver &amp;amp; 固件" vertex="1">
           <mxGeometry height="125" width="952" x="366" y="1616" as="geometry" />
         </mxCell>
         <mxCell id="ElHEa1uo2FIr3j50TdwK-116" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;" value="HW IP driver" vertex="1">
@@ -389,11 +389,17 @@
         <mxCell id="ElHEa1uo2FIr3j50TdwK-137" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="GPU复位" vertex="1">
           <mxGeometry height="60" width="169" x="630" y="1655" as="geometry" />
         </mxCell>
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-142" edge="1" parent="1" source="ElHEa1uo2FIr3j50TdwK-138" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ElHEa1uo2FIr3j50TdwK-141">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="ElHEa1uo2FIr3j50TdwK-138" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="拓扑信息导出" vertex="1">
           <mxGeometry height="60" width="169" x="1098" y="1655" as="geometry" />
         </mxCell>
         <mxCell id="ElHEa1uo2FIr3j50TdwK-139" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="向VF暴露XGMI能力" vertex="1">
           <mxGeometry height="60" width="169" x="864" y="1655" as="geometry" />
+        </mxCell>
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-141" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="user KFD" vertex="1">
+          <mxGeometry height="98" width="237" x="1064" y="1469" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
