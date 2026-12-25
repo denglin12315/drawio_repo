@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="7T4_WUchwiS3GVI5nJVW">
-    <mxGraphModel dx="2904" dy="1137" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="4262" dy="948" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -450,40 +450,61 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="ElHEa1uo2FIr3j50TdwK-159" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;" value="User Space" vertex="1">
-          <mxGeometry height="140.5" width="903" x="-833" y="662.25" as="geometry" />
+          <mxGeometry height="140.5" width="903" x="-1816" y="190" as="geometry" />
         </mxCell>
-        <mxCell id="ElHEa1uo2FIr3j50TdwK-161" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;" value="RAS_MGR" vertex="1">
-          <mxGeometry height="140.5" width="903" x="-833" y="1034.5" as="geometry" />
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-161" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;" value="RAS_MGR（ras接口层）" vertex="1">
+          <mxGeometry height="126" width="903" x="-1816" y="562" as="geometry" />
         </mxCell>
-        <mxCell id="ElHEa1uo2FIr3j50TdwK-162" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;" value="RAS_CORE" vertex="1">
-          <mxGeometry height="140.5" width="903" x="-833" y="1222" as="geometry" />
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-162" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;" value="RAS_CORE（ras命令与IP解耦）" vertex="1">
+          <mxGeometry height="140.5" width="903" x="-1816" y="733" as="geometry" />
         </mxCell>
         <mxCell id="ElHEa1uo2FIr3j50TdwK-163" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;" value="HW" vertex="1">
-          <mxGeometry height="140.5" width="903" x="-833" y="1410" as="geometry" />
+          <mxGeometry height="140.5" width="903" x="-1062" y="1211.5" as="geometry" />
         </mxCell>
         <mxCell id="ElHEa1uo2FIr3j50TdwK-164" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="sysfs&lt;div&gt;（CE/UE/POSION/badpage）&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="181" x="-757" y="708.75" as="geometry" />
+          <mxGeometry height="60" width="181" x="-1740" y="236.5" as="geometry" />
         </mxCell>
         <mxCell id="ElHEa1uo2FIr3j50TdwK-165" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="debugfs&lt;div&gt;（错误注入）&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="181" x="-496" y="708.75" as="geometry" />
+          <mxGeometry height="60" width="181" x="-1479" y="236.5" as="geometry" />
         </mxCell>
         <mxCell id="ElHEa1uo2FIr3j50TdwK-168" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="监控与警告&lt;div&gt;（趋势预警（CE 飙升）、故障定界（UE/Poison）、联动 draining、告警与 GPU reset 策略）&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="228.5" x="-235.5" y="708.75" as="geometry" />
+          <mxGeometry height="60" width="228.5" x="-1218.5" y="236.5" as="geometry" />
         </mxCell>
         <mxCell id="ElHEa1uo2FIr3j50TdwK-169" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;" value="AMDGPU RAS&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="140.5" width="903" x="-833" y="847.5" as="geometry" />
+          <mxGeometry height="140.5" width="903" x="-1816" y="375.25" as="geometry" />
         </mxCell>
-        <mxCell id="ElHEa1uo2FIr3j50TdwK-170" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ras ip和初始化" vertex="1">
-          <mxGeometry height="60" width="181" x="-787" y="896" as="geometry" />
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-170" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="各IP ras注册和初始化" vertex="1">
+          <mxGeometry height="60" width="181" x="-1770" y="423.75" as="geometry" />
         </mxCell>
         <mxCell id="ElHEa1uo2FIr3j50TdwK-171" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="sysfs/debug节点实现" vertex="1">
-          <mxGeometry height="60" width="181" x="-570" y="896" as="geometry" />
+          <mxGeometry height="60" width="181" x="-1553" y="423.75" as="geometry" />
         </mxCell>
-        <mxCell id="ElHEa1uo2FIr3j50TdwK-172" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="badpage sync" vertex="1">
-          <mxGeometry height="60" width="181" x="-142" y="896" as="geometry" />
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-172" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="badpage sync/reset恢复" vertex="1">
+          <mxGeometry height="60" width="181" x="-1125" y="423.75" as="geometry" />
         </mxCell>
         <mxCell id="ElHEa1uo2FIr3j50TdwK-173" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ras int处理" vertex="1">
-          <mxGeometry height="60" width="181" x="-354" y="896" as="geometry" />
+          <mxGeometry height="60" width="181" x="-1337" y="423.75" as="geometry" />
+        </mxCell>
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-174" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="GFX" vertex="1">
+          <mxGeometry height="60" width="120" x="-942" y="1257.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-175" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="UMC" vertex="1">
+          <mxGeometry height="60" width="120" x="-779" y="1257.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-176" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="......" vertex="1">
+          <mxGeometry height="60" width="120" x="-608" y="1257.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-177" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="EEPROM" vertex="1">
+          <mxGeometry height="60" width="120" x="-431" y="1257.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-178" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="命令分发与状态机" vertex="1">
+          <mxGeometry height="60" width="120" x="-1743" y="784" as="geometry" />
+        </mxCell>
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-180" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;命令分发&lt;/div&gt;（amdgpu_ras_cmd/.....）" vertex="1">
+          <mxGeometry height="60" width="181" x="-1660" y="598" as="geometry" />
+        </mxCell>
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-181" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="流程协调&lt;div&gt;（中断处理和主动查询直接互相踩踏）&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="181" x="-1275" y="598" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
