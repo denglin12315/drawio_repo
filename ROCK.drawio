@@ -1367,21 +1367,11 @@
         <mxCell id="8GJZtkfgeR76Is92jC5_-339" edge="1" parent="1" source="8GJZtkfgeR76Is92jC5_-335" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="8GJZtkfgeR76Is92jC5_-338">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="8GJZtkfgeR76Is92jC5_-346" connectable="0" parent="8GJZtkfgeR76Is92jC5_-339" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderWidth,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;labelBackgroundColor=#e51400;fontColor=#ffffff;labelBorderColor=#B20000;" value="eventid" vertex="1">
-          <mxGeometry relative="1" x="0.0014" y="-2" as="geometry">
-            <mxPoint as="offset" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="8GJZtkfgeR76Is92jC5_-335" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="event module" vertex="1">
           <mxGeometry height="60" width="120" x="-1041" y="-638" as="geometry" />
         </mxCell>
         <mxCell id="8GJZtkfgeR76Is92jC5_-341" edge="1" parent="1" source="8GJZtkfgeR76Is92jC5_-336" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="8GJZtkfgeR76Is92jC5_-335">
           <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="8GJZtkfgeR76Is92jC5_-345" connectable="0" parent="8GJZtkfgeR76Is92jC5_-341" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderWidth,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;labelBackgroundColor=#e51400;fontColor=#ffffff;labelBorderColor=#B20000;" value="eventid" vertex="1">
-          <mxGeometry relative="1" x="0.0144" y="1" as="geometry">
-            <mxPoint as="offset" />
-          </mxGeometry>
         </mxCell>
         <mxCell id="8GJZtkfgeR76Is92jC5_-336" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="GPU interrupt&lt;div&gt;setevent&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="-1041" y="-530" as="geometry" />
@@ -1389,9 +1379,19 @@
         <mxCell id="8GJZtkfgeR76Is92jC5_-340" edge="1" parent="1" source="8GJZtkfgeR76Is92jC5_-337" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="8GJZtkfgeR76Is92jC5_-335">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="8GJZtkfgeR76Is92jC5_-347" connectable="0" parent="8GJZtkfgeR76Is92jC5_-340" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderWidth,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;labelBackgroundColor=#e51400;fontColor=#ffffff;labelBorderColor=#B20000;" value="eventid" vertex="1">
+        <mxCell id="8GJZtkfgeR76Is92jC5_-347" connectable="0" parent="8GJZtkfgeR76Is92jC5_-340" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderWidth,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;labelBackgroundColor=#e51400;fontColor=#ffffff;labelBorderColor=#B20000;" value="KFD_IOC_SET_EVENT(eventid)" vertex="1">
           <mxGeometry relative="1" x="0.0086" y="-2" as="geometry">
-            <mxPoint as="offset" />
+            <mxPoint x="50" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8GJZtkfgeR76Is92jC5_-348" connectable="0" parent="8GJZtkfgeR76Is92jC5_-340" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderWidth,defaultLabelBackgroundColor,labelPadding;labelBackgroundColor=#e51400;fontColor=#ffffff;labelBorderColor=#B20000;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="KFD_IOC_WAIT_EVENT(eventid)" vertex="1">
+          <mxGeometry relative="1" x="0.0086" y="-2" as="geometry">
+            <mxPoint x="-177" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8GJZtkfgeR76Is92jC5_-349" connectable="0" parent="8GJZtkfgeR76Is92jC5_-340" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderWidth,defaultLabelBackgroundColor,labelPadding;labelBackgroundColor=#e51400;fontColor=#ffffff;labelBorderColor=#B20000;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="KFD_IOC_SET_EVENT(eventid)" vertex="1">
+          <mxGeometry relative="1" x="0.0086" y="-2" as="geometry">
+            <mxPoint x="-70" y="126" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="8GJZtkfgeR76Is92jC5_-337" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="user thread setevent" vertex="1">
