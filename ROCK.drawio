@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="7T4_WUchwiS3GVI5nJVW">
-    <mxGraphModel dx="3235" dy="1490" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="3538" dy="1663" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -201,7 +201,7 @@
         <mxCell id="ElHEa1uo2FIr3j50TdwK-49" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;" value="GPU3" vertex="1">
           <mxGeometry height="158.5" width="98" x="624" y="1193.5" as="geometry" />
         </mxCell>
-        <mxCell id="ElHEa1uo2FIr3j50TdwK-51" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;" value="VM &amp;amp; PT 0" vertex="1">
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-51" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#6d8764;fontColor=#ffffff;strokeColor=#3A5431;" value="VM &amp;amp; PT 0" vertex="1">
           <mxGeometry height="104" width="98" x="211" y="1025" as="geometry" />
         </mxCell>
         <mxCell id="ElHEa1uo2FIr3j50TdwK-52" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;" value="VM &amp;amp; PT 1" vertex="1">
@@ -213,7 +213,7 @@
         <mxCell id="ElHEa1uo2FIr3j50TdwK-54" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;" value="VM &amp;amp; PT 3" vertex="1">
           <mxGeometry height="104" width="98" x="624" y="1025" as="geometry" />
         </mxCell>
-        <mxCell id="ElHEa1uo2FIr3j50TdwK-58" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="VRAM" vertex="1">
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-58" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#6d8764;fontColor=#ffffff;strokeColor=#3A5431;" value="VRAM" vertex="1">
           <mxGeometry height="84" width="55" x="232.5" y="1244" as="geometry" />
         </mxCell>
         <mxCell id="ElHEa1uo2FIr3j50TdwK-59" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="VRAM" vertex="1">
@@ -225,7 +225,7 @@
         <mxCell id="ElHEa1uo2FIr3j50TdwK-63" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="VRAM" vertex="1">
           <mxGeometry height="84" width="55" x="645.5" y="1244" as="geometry" />
         </mxCell>
-        <mxCell id="ElHEa1uo2FIr3j50TdwK-66" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Process GPU VA" vertex="1">
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-66" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#6d8764;fontColor=#ffffff;strokeColor=#3A5431;" value="GPU VA" vertex="1">
           <mxGeometry height="60" width="511" x="211" y="943" as="geometry" />
         </mxCell>
         <mxCell id="ElHEa1uo2FIr3j50TdwK-75" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ElHEa1uo2FIr3j50TdwK-52">
@@ -243,7 +243,7 @@
             <mxPoint x="675" y="1003" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="ElHEa1uo2FIr3j50TdwK-70" edge="1" parent="1" source="ElHEa1uo2FIr3j50TdwK-51" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="ElHEa1uo2FIr3j50TdwK-58" value="">
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-70" edge="1" parent="1" source="ElHEa1uo2FIr3j50TdwK-51" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fillColor=#6d8764;strokeColor=#3A5431;" target="ElHEa1uo2FIr3j50TdwK-58" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="520" y="1102" as="sourcePoint" />
             <mxPoint x="570" y="1052" as="targetPoint" />
@@ -1531,7 +1531,7 @@
         <mxCell id="8GJZtkfgeR76Is92jC5_-394" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="evt data" vertex="1">
           <mxGeometry height="23" width="89" x="-75.5" y="-619.5" as="geometry" />
         </mxCell>
-        <mxCell id="8GJZtkfgeR76Is92jC5_-399" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+        <mxCell id="8GJZtkfgeR76Is92jC5_-399" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#6d8764;strokeColor=#3A5431;">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="260" y="1003" as="sourcePoint" />
             <mxPoint x="260" y="1025" as="targetPoint" />
