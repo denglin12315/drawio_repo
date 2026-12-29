@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="7T4_WUchwiS3GVI5nJVW">
-    <mxGraphModel dx="8774" dy="4648" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="3235" dy="1490" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -225,29 +225,23 @@
         <mxCell id="ElHEa1uo2FIr3j50TdwK-63" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="VRAM" vertex="1">
           <mxGeometry height="84" width="55" x="645.5" y="1244" as="geometry" />
         </mxCell>
-        <mxCell id="ElHEa1uo2FIr3j50TdwK-74" edge="1" parent="1" source="ElHEa1uo2FIr3j50TdwK-66" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ElHEa1uo2FIr3j50TdwK-51">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-66" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Process GPU VA" vertex="1">
+          <mxGeometry height="60" width="511" x="211" y="943" as="geometry" />
         </mxCell>
-        <mxCell id="ElHEa1uo2FIr3j50TdwK-66" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="GPU0 VA" vertex="1">
-          <mxGeometry height="60" width="98" x="211" y="943" as="geometry" />
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-75" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ElHEa1uo2FIr3j50TdwK-52">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="393" y="1003" as="sourcePoint" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="ElHEa1uo2FIr3j50TdwK-75" edge="1" parent="1" source="ElHEa1uo2FIr3j50TdwK-67" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ElHEa1uo2FIr3j50TdwK-52">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-76" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ElHEa1uo2FIr3j50TdwK-53">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="534" y="1003" as="sourcePoint" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="ElHEa1uo2FIr3j50TdwK-67" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="GPU1 VA" vertex="1">
-          <mxGeometry height="60" width="98" x="344" y="943" as="geometry" />
-        </mxCell>
-        <mxCell id="ElHEa1uo2FIr3j50TdwK-76" edge="1" parent="1" source="ElHEa1uo2FIr3j50TdwK-68" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ElHEa1uo2FIr3j50TdwK-53">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="ElHEa1uo2FIr3j50TdwK-68" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="GPU2 VA" vertex="1">
-          <mxGeometry height="60" width="98" x="485" y="943" as="geometry" />
-        </mxCell>
-        <mxCell id="ElHEa1uo2FIr3j50TdwK-77" edge="1" parent="1" source="ElHEa1uo2FIr3j50TdwK-69" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ElHEa1uo2FIr3j50TdwK-54">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="ElHEa1uo2FIr3j50TdwK-69" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="GPU3 VA" vertex="1">
-          <mxGeometry height="60" width="98" x="626" y="943" as="geometry" />
+        <mxCell id="ElHEa1uo2FIr3j50TdwK-77" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ElHEa1uo2FIr3j50TdwK-54">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="675" y="1003" as="sourcePoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="ElHEa1uo2FIr3j50TdwK-70" edge="1" parent="1" source="ElHEa1uo2FIr3j50TdwK-51" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="ElHEa1uo2FIr3j50TdwK-58" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
@@ -1536,6 +1530,12 @@
         </mxCell>
         <mxCell id="8GJZtkfgeR76Is92jC5_-394" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="evt data" vertex="1">
           <mxGeometry height="23" width="89" x="-75.5" y="-619.5" as="geometry" />
+        </mxCell>
+        <mxCell id="8GJZtkfgeR76Is92jC5_-399" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="260" y="1003" as="sourcePoint" />
+            <mxPoint x="260" y="1025" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
